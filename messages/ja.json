@@ -1,0 +1,263 @@
+{
+  "common": {
+    "getStarted": "始める",
+    "learnMore": "詳細を見る",
+    "contactUs": "お問い合わせ",
+    "readMore": "続きを読む",
+    "loading": "読み込み中...",
+    "error": "エラー",
+    "success": "成功",
+    "submit": "送信",
+    "cancel": "キャンセル",
+    "save": "保存",
+    "delete": "削除",
+    "edit": "編集",
+    "back": "戻る",
+    "next": "次へ",
+    "previous": "前へ"
+  },
+  "nav": {
+    "home": "ホーム",
+    "services": "サービス",
+    "about": "会社概要",
+    "contact": "お問い合わせ",
+    "dashboard": "ダッシュボード"
+  },
+  "home": {
+    "title": "日本への移住を簡単に",
+    "subtitle": "AIを活用した自動化、リアルタイム追跡、シームレスな文書管理により、ビザ処理の未来を体験してください。今すぐ申請の旅を変えましょう。",
+    "trustBadge": "高度なAIと自動化により提供",
+    "stats": {
+      "applications": "処理済み申請",
+      "successRate": "成功率",
+      "timeSaved": "時間短縮",
+      "support": "サポート対応"
+    }
+  },
+  "services": {
+    "title": "私たちのサービス",
+    "subtitle": "最先端技術を活用した、日本移住に関する包括的なソリューション",
+    "visaProcessing": {
+      "title": "ビザ処理自動化",
+      "description": "インテリジェントな文書処理とリアルタイムステータス更新による自動ビザ申請処理。",
+      "features": {
+        "title": "主な機能",
+        "subtitle": "革新的な機能で、ビザ申請プロセスを簡単にします。",
+        "automatedForm": {
+          "title": "自動フォーム入力",
+          "description": "AIを活用したフォーム自動入力とインテリジェントなフィールド検出・検証機能。"
+        },
+        "realTime": {
+          "title": "リアルタイム処理",
+          "description": "ステータス更新と通知を伴う即座の文書処理。"
+        },
+        "secure": {
+          "title": "安全で準拠",
+          "description": "GDPRおよびCCPAに準拠した銀行レベルのセキュリティ。"
+        },
+        "timeSavings": {
+          "title": "50%の時間短縮",
+          "description": "自動化されたワークフローで処理時間を大幅に短縮。"
+        }
+      },
+      "process": {
+        "title": "プロセス",
+        "subtitle": "4つの簡単なステップでビザ申請を完了",
+        "step1": {
+          "title": "文書アップロード",
+          "description": "暗号化されたポータルを通じて文書を安全にアップロード。"
+        },
+        "step2": {
+          "title": "AI処理",
+          "description": "AIが文書を分析し、データを自動的に抽出します。"
+        },
+        "step3": {
+          "title": "フォーム生成",
+          "description": "申請フォームが抽出された情報で自動的に入力されます。"
+        },
+        "step4": {
+          "title": "確認と提出",
+          "description": "完成したフォームを確認し、ワンクリックで提出。"
+        }
+      },
+      "cta": {
+        "title": "今すぐ始めましょう",
+        "description": "ビザ申請プロセスを自動化し、時間を節約しましょう。",
+        "button": "無料トライアルを開始"
+      }
+    },
+    "documentAutomation": {
+      "title": "文書自動化",
+      "description": "AIを活用した文書処理、テンプレート生成、あらゆるニーズに対応するインテリジェントなフォーマット。",
+      "features": {
+        "title": "主な機能",
+        "subtitle": "革新的な機能で、文書処理を簡単にします。",
+        "processing": {
+          "title": "文書処理",
+          "description": "あらゆる形式からAIを活用した文書分析とデータ抽出。"
+        },
+        "template": {
+          "title": "テンプレート生成",
+          "description": "テンプレートから専門的な文書を自動生成。"
+        },
+        "conversion": {
+          "title": "形式変換",
+          "description": "PDF、DOCX、その他の形式間をシームレスに変換。"
+        },
+        "batch": {
+          "title": "バッチ処理",
+          "description": "複数の文書を同時に処理し、最大の効率を実現。"
+        }
+      },
+      "benefits": {
+        "title": "メリット",
+        "benefit1": "手動データ入力を90%削減",
+        "benefit2": "文書処理における人的エラーを排除",
+        "benefit3": "手動方法より10倍高速に文書を処理",
+        "benefit4": "すべての文書で一貫したフォーマットを維持"
+      },
+      "cta": {
+        "title": "今すぐ始めましょう",
+        "description": "文書処理を自動化し、時間とリソースを節約しましょう。",
+        "button": "無料トライアルを開始"
+      }
+    },
+    "aiVerification": {
+      "title": "AI検証",
+      "description": "QRコード統合と不正検出を備えた高度なAI文書検証。",
+      "features": {
+        "title": "主な機能",
+        "subtitle": "文書検証のための高度なAI技術。",
+        "analysis": {
+          "title": "AI文書分析",
+          "description": "文書分類と検証のための高度な機械学習モデル。"
+        },
+        "qr": {
+          "title": "QRコード検証",
+          "description": "文書の真正性を確認するための安全なQRコードを生成・検証。"
+        },
+        "fraud": {
+          "title": "不正検出",
+          "description": "99.5%の精度で異常や潜在的な不正を検出。"
+        },
+        "realtime": {
+          "title": "リアルタイム検証",
+          "description": "詳細な信頼スコア付きの即座の検証結果。"
+        }
+      },
+      "stats": {
+        "accuracy": "精度率",
+        "time": "検証時間",
+        "verified": "検証済み文書"
+      },
+      "cta": {
+        "title": "今すぐ始めましょう",
+        "description": "AI検証システムで文書の信頼性を確保しましょう。",
+        "button": "無料トライアルを開始"
+      }
+    }
+  },
+  "about": {
+    "title": "Risenovaについて",
+    "subtitle": "日本への移住を誰にとっても簡単に、アクセスしやすく、効率的にするという使命を持って設立されました。",
+    "story": {
+      "title": "私たちの物語",
+      "content": "Risenova Japan HRは、日本への移住プロセスを革新するために設立されました。AIと自動化技術の力を活用して、複雑なビザ申請プロセスを簡素化し、誰もが日本で新しい生活を始められるようにしています。"
+    },
+    "values": {
+      "title": "私たちの価値観",
+      "innovation": {
+        "title": "革新",
+        "description": "最先端技術で常に限界に挑戦。"
+      },
+      "clientFirst": {
+        "title": "顧客第一",
+        "description": "お客様の成功が私たちの最優先事項。"
+      },
+      "excellence": {
+        "title": "卓越性",
+        "description": "提供するすべてのサービスで卓越した品質を提供。"
+      },
+      "global": {
+        "title": "グローバル展開",
+        "description": "ローカライズされた専門知識で世界中のクライアントにサービスを提供。"
+      }
+    },
+    "stats": {
+      "applications": "処理済み申請",
+      "successRate": "成功率",
+      "countries": "サービス提供国"
+    },
+    "cta": {
+      "title": "一緒に働きましょう",
+      "description": "日本への移住の旅を始める準備ができましたか？お問い合わせください。",
+      "button": "お問い合わせ"
+    }
+  },
+  "contact": {
+    "title": "お問い合わせ",
+    "subtitle": "質問やサポートが必要ですか？お気軽にお問い合わせください。",
+    "form": {
+      "title": "メッセージを送信",
+      "description": "以下のフォームにご記入ください。",
+      "name": "お名前",
+      "email": "メールアドレス",
+      "phone": "電話番号（任意）",
+      "subject": "件名",
+      "message": "メッセージ",
+      "send": "送信",
+      "sending": "送信中...",
+      "success": "メッセージが正常に送信されました！すぐにご連絡いたします。",
+      "error": "メッセージの送信に失敗しました。もう一度お試しください。"
+    },
+    "info": {
+      "title": "連絡先情報",
+      "subtitle": "お気軽にお問い合わせください。通常24時間以内にご返信いたします。",
+      "email": "メール",
+      "phone": "電話",
+      "address": "住所",
+      "businessHours": "営業時間",
+      "hours": "月曜日〜金曜日: 9:00 - 18:00 (JST)"
+    }
+  },
+  "dashboard": {
+    "overview": "概要",
+    "visaProcessing": "ビザ処理",
+    "documents": "文書",
+    "verification": "検証",
+    "automation": "自動化",
+    "analytics": "分析",
+    "activity": "アクティビティ",
+    "data": "データ管理",
+    "integrations": "統合",
+    "settings": "設定",
+    "help": "ヘルプとサポート",
+    "logout": "ログアウト"
+  },
+  "features": {
+    "lightning": {
+      "title": "超高速",
+      "description": "数日ではなく、数分で申請を処理します。"
+    },
+    "security": {
+      "title": "銀行レベルのセキュリティ",
+      "description": "エンタープライズグレードの暗号化でデータを保護します。"
+    },
+    "tracking": {
+      "title": "リアルタイム追跡",
+      "description": "申請ステータスをリアルタイムで監視します。"
+    },
+    "language": {
+      "title": "多言語対応",
+      "description": "英語、日本語、ベンガル語をサポートします。"
+    },
+    "privacy": {
+      "title": "プライバシー第一",
+      "description": "個人情報を完全にコントロールします。"
+    },
+    "analytics": {
+      "title": "高度な分析",
+      "description": "より良い意思決定のためのデータ駆動型インサイト。"
+    }
+  }
+}

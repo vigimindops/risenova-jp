@@ -1,0 +1,783 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Dark Theme Colors - Grok Inspired */
+  --background: 0 0% 0%;
+  --background-surface: 0 0% 4%;
+  --background-elevated: 0 0% 8%;
+  --background-border: 0 0% 12%;
+
+  /* Primary Colors */
+  --primary: 217 91% 60%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 262 83% 58%;
+  --secondary-foreground: 0 0% 100%;
+
+  /* Accent Colors */
+  --accent: 217 91% 60%;
+  --accent-foreground: 0 0% 100%;
+  --success: 142 71% 45%;
+  --warning: 38 92% 50%;
+  --error: 0 84% 60%;
+
+  /* Text Colors */
+  --text-primary: 0 0% 100%;
+  --text-secondary: 0 0% 63%;
+  --text-tertiary: 0 0% 44%;
+  --text-disabled: 0 0% 25%;
+
+  /* Border & Muted */
+  --border: 0 0% 12%;
+  --input: 0 0% 12%;
+  --ring: 217 91% 60%;
+  --muted: 0 0% 4%;
+  --muted-foreground: 0 0% 63%;
+
+  /* Radius */
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-text-primary antialiased;
+    font-family: var(--font-sans), system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-semibold tracking-tight;
+  }
+
+  h1 {
+    @apply text-5xl md:text-6xl lg:text-7xl;
+  }
+
+  h2 {
+    @apply text-4xl md:text-5xl lg:text-6xl;
+  }
+
+  h3 {
+    @apply text-3xl md:text-4xl;
+  }
+
+  h4 {
+    @apply text-2xl md:text-3xl;
+  }
+
+  h5 {
+    @apply text-xl md:text-2xl;
+  }
+
+  h6 {
+    @apply text-lg md:text-xl;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary;
+  }
+
+  .text-gradient-subtle {
+    @apply bg-clip-text text-transparent;
+    background: linear-gradient(135deg, hsl(var(--primary) / 0.25) 0%, hsl(var(--secondary) / 0.2) 100%);
+    opacity: 0.5;
+    filter: blur(0.3px);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .text-terminal-text {
+    font-family: var(--font-mono), 'Courier New', monospace;
+    letter-spacing: 0.08em;
+    text-shadow: 
+      0 0 10px hsl(var(--success) / 0.2),
+      0 0 20px hsl(var(--success) / 0.1),
+      0 0 30px hsl(var(--success) / 0.05);
+    filter: blur(0.4px);
+  }
+
+  .text-terminal-content {
+    color: hsl(var(--success) / 0.35);
+    filter: blur(0.3px);
+    text-shadow: 0 0 5px hsl(var(--success) / 0.15);
+  }
+
+  .text-terminal-title {
+    font-family: var(--font-mono), 'Courier New', monospace;
+    letter-spacing: 0.1em;
+    color: hsl(var(--success) / 0.4);
+    text-shadow: 
+      0 0 12px hsl(var(--success) / 0.25),
+      0 0 24px hsl(var(--success) / 0.15),
+      0 0 36px hsl(var(--success) / 0.08);
+    filter: blur(0.5px);
+  }
+
+  .gradient-hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+
+  .gradient-card {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+  }
+
+  .glass-effect {
+    @apply bg-background-surface/80 backdrop-blur-xl border border-border;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.6s ease-out;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Geometric Agency-Style Background Effects */
+  .geometric-grid {
+    background-image: 
+      linear-gradient(hsl(var(--primary) / 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--primary) / 0.08) 1px, transparent 1px);
+    background-size: 
+      120px 120px,
+      120px 120px;
+    background-position: 
+      0 0,
+      0 0;
+    animation: gridMove 40s linear infinite;
+    opacity: 0.4;
+    contain: layout style paint;
+  }
+
+  @keyframes gridMove {
+    0% {
+      background-position: 
+        0 0,
+        0 0;
+    }
+    100% {
+      background-position: 
+        120px 120px,
+        120px 120px;
+    }
+  }
+
+  /* Geometric Shapes - Optimized for Performance */
+  .geometric-triangle-1 {
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+    background: linear-gradient(135deg, hsl(var(--primary) / 0.1) 0%, transparent 70%);
+    animation: triangleFloat1 30s ease-in-out infinite;
+    filter: blur(20px);
+    contain: layout style paint;
+  }
+
+  .geometric-triangle-2 {
+    clip-path: polygon(50% 100%, 0% 0%, 100% 0%);
+    background: linear-gradient(45deg, hsl(var(--secondary) / 0.08) 0%, transparent 65%);
+    animation: triangleFloat2 28s ease-in-out infinite;
+    filter: blur(18px);
+    contain: layout style paint;
+  }
+
+  .geometric-hexagon-1 {
+    clip-path: polygon(30% 0%, 70% 0%, 100% 50%, 70% 100%, 30% 100%, 0% 50%);
+    background: linear-gradient(120deg, hsl(var(--primary) / 0.08) 0%, hsl(var(--secondary) / 0.06) 100%);
+    animation: hexagonRotate1 40s linear infinite;
+    filter: blur(25px);
+    contain: layout style paint;
+  }
+
+  .geometric-hexagon-2 {
+    clip-path: polygon(30% 0%, 70% 0%, 100% 50%, 70% 100%, 30% 100%, 0% 50%);
+    background: radial-gradient(circle, hsl(var(--secondary) / 0.08) 0%, transparent 70%);
+    animation: hexagonRotate2 45s linear infinite reverse;
+    filter: blur(30px);
+    contain: layout style paint;
+  }
+
+  .geometric-square-1 {
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+    background: linear-gradient(45deg, hsl(var(--primary) / 0.06) 0%, transparent 60%);
+    transform: rotate(45deg);
+    animation: squarePulse 25s ease-in-out infinite;
+    filter: blur(22px);
+    contain: layout style paint;
+  }
+
+  @keyframes triangleFloat1 {
+    0%, 100% {
+      transform: translate(0, 0) rotate(0deg);
+    }
+    33% {
+      transform: translate(30px, -40px) rotate(120deg);
+    }
+    66% {
+      transform: translate(-20px, 30px) rotate(240deg);
+    }
+  }
+
+  @keyframes triangleFloat2 {
+    0%, 100% {
+      transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+      transform: translate(-35px, 50px) rotate(180deg);
+    }
+  }
+
+  @keyframes hexagonRotate1 {
+    0% {
+      transform: rotate(0deg) scale(1);
+    }
+    50% {
+      transform: rotate(180deg) scale(1.1);
+    }
+    100% {
+      transform: rotate(360deg) scale(1);
+    }
+  }
+
+  @keyframes hexagonRotate2 {
+    0% {
+      transform: rotate(0deg) scale(1);
+    }
+    50% {
+      transform: rotate(-180deg) scale(0.9);
+    }
+    100% {
+      transform: rotate(-360deg) scale(1);
+    }
+  }
+
+  @keyframes squarePulse {
+    0%, 100% {
+      transform: rotate(45deg) scale(1);
+      opacity: 0.6;
+    }
+    50% {
+      transform: rotate(225deg) scale(1.2);
+      opacity: 0.8;
+    }
+  }
+
+  /* Geometric Lines - Optimized for Performance */
+  .geometric-lines {
+    background-image: 
+      linear-gradient(45deg, hsl(var(--primary) / 0.06) 0%, transparent 50%),
+      linear-gradient(-45deg, hsl(var(--secondary) / 0.05) 0%, transparent 50%);
+    background-size: 
+      200% 2px,
+      200% 2px;
+    background-position: 
+      0% 20%,
+      100% 40%;
+    animation: linesMove 40s linear infinite;
+    opacity: 0.5;
+    contain: layout style paint;
+  }
+
+  @keyframes linesMove {
+    0% {
+      background-position: 
+        0% 20%,
+        100% 40%;
+      opacity: 0.5;
+    }
+    50% {
+      background-position: 
+        100% 80%,
+        0% 60%;
+      opacity: 0.6;
+    }
+    100% {
+      background-position: 
+        0% 20%,
+        100% 40%;
+      opacity: 0.5;
+    }
+  }
+
+  /* Reduced Motion Support - Optimized */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+    
+    .geometric-lines,
+    .geometric-grid,
+    .geometric-triangle-1,
+    .geometric-hexagon-1,
+    .geometric-square-1 {
+      animation: none !important;
+    }
+  }
+
+  @keyframes blobMorph1 {
+    0%, 100% {
+      clip-path: polygon(
+        30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%
+      );
+      transform: translate(0, 0) scale(1);
+    }
+    25% {
+      clip-path: polygon(
+        20% 10%, 80% 5%, 95% 40%, 90% 80%, 60% 95%, 25% 90%, 5% 60%, 10% 20%
+      );
+      transform: translate(20px, -30px) scale(1.1);
+    }
+    50% {
+      clip-path: polygon(
+        40% 5%, 75% 15%, 100% 25%, 95% 65%, 80% 100%, 40% 95%, 15% 75%, 5% 40%
+      );
+      transform: translate(-15px, 20px) scale(0.9);
+    }
+    75% {
+      clip-path: polygon(
+        15% 15%, 85% 10%, 100% 35%, 100% 75%, 75% 100%, 20% 85%, 0% 50%, 5% 25%
+      );
+      transform: translate(30px, 10px) scale(1.05);
+    }
+  }
+
+  @keyframes blobMorph2 {
+    0%, 100% {
+      clip-path: polygon(
+        50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%
+      );
+      transform: translate(0, 0) scale(1) rotate(0deg);
+    }
+    33% {
+      clip-path: polygon(
+        40% 10%, 90% 20%, 95% 80%, 60% 100%, 10% 85%, 5% 30%, 15% 15%
+      );
+      transform: translate(-25px, 35px) scale(1.15) rotate(120deg);
+    }
+    66% {
+      clip-path: polygon(
+        60% 5%, 100% 15%, 100% 85%, 40% 95%, 0% 70%, 0% 20%, 20% 10%
+      );
+      transform: translate(20px, -25px) scale(0.85) rotate(240deg);
+    }
+  }
+
+  @keyframes blobMorph3 {
+    0%, 100% {
+      clip-path: polygon(
+        25% 0%, 100% 0%, 100% 100%, 25% 100%, 0% 50%
+      );
+      transform: translate(0, 0) scale(1) rotate(0deg);
+    }
+    33% {
+      clip-path: polygon(
+        15% 10%, 95% 5%, 100% 95%, 35% 100%, 5% 60%, 10% 20%
+      );
+      transform: translate(40px, -20px) scale(1.2) rotate(90deg);
+    }
+    66% {
+      clip-path: polygon(
+        35% 5%, 100% 10%, 95% 100%, 15% 95%, 0% 40%, 5% 15%
+      );
+      transform: translate(-30px, 30px) scale(0.8) rotate(180deg);
+    }
+  }
+
+  /* Animated Gradient Mesh Grid - Vibrant Colors */
+  .gradient-mesh {
+    background-image: 
+      linear-gradient(#3a86ff 1px, transparent 1px),
+      linear-gradient(90deg, #3a86ff 1px, transparent 1px),
+      linear-gradient(#ff006e 1px, transparent 1px),
+      linear-gradient(90deg, #ff006e 1px, transparent 1px),
+      linear-gradient(#06ffa5 0.5px, transparent 0.5px),
+      linear-gradient(90deg, #06ffa5 0.5px, transparent 0.5px);
+    background-size: 
+      80px 80px,
+      80px 80px,
+      160px 160px,
+      160px 160px,
+      40px 40px,
+      40px 40px;
+    background-position: 
+      0 0,
+      0 0,
+      40px 40px,
+      40px 40px,
+      20px 20px,
+      20px 20px;
+    animation: meshMove 15s linear infinite;
+    opacity: 0.6;
+    mix-blend-mode: screen;
+  }
+
+  @keyframes meshMove {
+    0% {
+      background-position: 
+        0 0,
+        0 0,
+        50px 50px,
+        50px 50px;
+    }
+    100% {
+      background-position: 
+        100px 100px,
+        100px 100px,
+        150px 150px,
+        150px 150px;
+    }
+  }
+
+  /* Animated Noise Texture */
+  .noise-texture {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    background-size: 200px 200px;
+    animation: noiseMove 0.2s steps(8) infinite;
+  }
+
+  @keyframes noiseMove {
+    0% {
+      background-position: 0 0;
+    }
+    100% {
+      background-position: 200px 200px;
+    }
+  }
+
+  /* Geometric Orbs - Professional Agency Style */
+  .geometric-orb-1 {
+    background: 
+      radial-gradient(circle at 30% 30%, hsl(var(--primary) / 0.2) 0%, transparent 60%),
+      radial-gradient(circle at 70% 70%, hsl(var(--secondary) / 0.15) 0%, transparent 70%);
+    border-radius: 50%;
+    filter: blur(100px);
+    animation: orbFloat1 20s ease-in-out infinite;
+    opacity: 0.6;
+  }
+
+  .geometric-orb-2 {
+    background: 
+      radial-gradient(circle at 50% 50%, hsl(var(--secondary) / 0.18) 0%, hsl(var(--primary) / 0.12) 40%, transparent 75%);
+    border-radius: 50%;
+    filter: blur(90px);
+    animation: orbFloat2 22s ease-in-out infinite;
+    opacity: 0.55;
+  }
+
+  @keyframes orbFloat1 {
+    0%, 100% {
+      transform: translate(0, 0) scale(1);
+    }
+    33% {
+      transform: translate(40px, -60px) scale(1.1);
+    }
+    66% {
+      transform: translate(-30px, 40px) scale(0.95);
+    }
+  }
+
+  @keyframes orbFloat2 {
+    0%, 100% {
+      transform: translate(0, 0) scale(1);
+    }
+    50% {
+      transform: translate(-50px, 60px) scale(1.15);
+    }
+  }
+
+  /* Gripped Style Section - Unique Design */
+  .gripped-container {
+    background: 
+      linear-gradient(135deg, hsl(var(--background-elevated)) 0%, hsl(var(--background-surface)) 100%),
+      repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 2px,
+        hsl(var(--primary) / 0.05) 2px,
+        hsl(var(--primary) / 0.05) 4px
+      );
+    border: 2px solid hsl(var(--primary) / 0.2);
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 
+      0 20px 60px -15px hsl(var(--primary) / 0.2),
+      inset 0 1px 0 hsl(var(--primary) / 0.1);
+  }
+
+  .gripped-pattern {
+    background-image: 
+      repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 10px,
+        hsl(var(--primary) / 0.03) 10px,
+        hsl(var(--primary) / 0.03) 20px
+      ),
+      repeating-linear-gradient(
+        -45deg,
+        transparent,
+        transparent 10px,
+        hsl(var(--secondary) / 0.03) 10px,
+        hsl(var(--secondary) / 0.03) 20px
+      );
+    background-size: 40px 40px;
+    animation: patternMove 20s linear infinite;
+  }
+
+  @keyframes patternMove {
+    0% {
+      background-position: 0 0, 0 0;
+    }
+    100% {
+      background-position: 40px 40px, -40px -40px;
+    }
+  }
+
+  .gripped-lines {
+    background-image: 
+      linear-gradient(90deg, transparent 0%, hsl(var(--primary) / 0.1) 50%, transparent 100%),
+      linear-gradient(0deg, transparent 0%, hsl(var(--primary) / 0.1) 50%, transparent 100%);
+    background-size: 
+      100% 1px,
+      1px 100%;
+    background-position: 
+      center top,
+      left center;
+    background-repeat: no-repeat;
+    opacity: 0.5;
+  }
+
+  .gripped-text {
+    position: relative;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  .gripped-gradient {
+    background: linear-gradient(
+      135deg,
+      hsl(var(--primary)) 0%,
+      hsl(var(--secondary)) 50%,
+      hsl(var(--primary)) 100%
+    );
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientShift 5s ease infinite;
+    position: relative;
+    display: inline-block;
+  }
+
+  .gripped-gradient::before {
+    content: attr(data-text);
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    background: linear-gradient(
+      135deg,
+      hsl(var(--primary) / 0.3) 0%,
+      hsl(var(--secondary) / 0.3) 50%,
+      hsl(var(--primary) / 0.3) 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: blur(20px);
+    transform: scale(1.05);
+    animation: gradientShift 5s ease infinite;
+  }
+
+  @keyframes gradientShift {
+    0%, 100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+
+  /* Additional Gripped Effects */
+  .gripped-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      hsl(var(--primary) / 0.1),
+      transparent
+    );
+    animation: shine 3s infinite;
+  }
+
+  @keyframes shine {
+    0% {
+      left: -100%;
+    }
+    100% {
+      left: 100%;
+    }
+  }
+
+  /* Advanced Features Section Styles */
+  .features-grid-pattern {
+    background-image: 
+      linear-gradient(hsl(var(--primary) / 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--primary) / 0.05) 1px, transparent 1px);
+    background-size: 50px 50px;
+    background-position: 0 0;
+    animation: gridPatternMove 20s linear infinite;
+  }
+
+  @keyframes gridPatternMove {
+    0% {
+      background-position: 0 0;
+    }
+    100% {
+      background-position: 50px 50px;
+    }
+  }
+
+  .advanced-feature-card {
+    position: relative;
+    background: hsl(var(--background-elevated));
+    backdrop-filter: blur(10px);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .advanced-feature-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, hsl(var(--primary) / 0.3), hsl(var(--secondary) / 0.3));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.5s;
+  }
+
+  .advanced-feature-card:hover::before {
+    opacity: 1;
+  }
+
+  /* Gripped Features Container - Optimized */
+  .gripped-feature-container {
+    background: 
+      linear-gradient(135deg, hsl(var(--background-elevated) / 0.8) 0%, hsl(var(--background-surface) / 0.9) 100%),
+      repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 2px,
+        hsl(var(--primary) / 0.02) 2px,
+        hsl(var(--primary) / 0.02) 4px
+      );
+    border: 1px solid hsl(var(--border) / 0.5);
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 
+      0 4px 20px -8px hsl(var(--primary) / 0.08),
+      inset 0 1px 0 hsl(var(--primary) / 0.03);
+    backdrop-filter: blur(10px);
+    contain: layout style paint;
+    will-change: transform;
+  }
+
+  .gripped-feature-container:hover {
+    border-color: hsl(var(--primary) / 0.25);
+    box-shadow: 
+      0 12px 40px -12px hsl(var(--primary) / 0.15),
+      inset 0 1px 0 hsl(var(--primary) / 0.08);
+    transform: translateY(-4px);
+  }
+
+  .gripped-feature-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      hsl(var(--primary) / 0.05),
+      transparent
+    );
+    transition: left 0.6s ease;
+  }
+
+  .gripped-feature-container:hover::before {
+    left: 100%;
+  }
+
+  .gripped-feature-title {
+    background: linear-gradient(
+      135deg,
+      hsl(var(--foreground)) 0%,
+      hsl(var(--foreground) / 0.9) 50%,
+      hsl(var(--foreground)) 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.3;
+  }
+
+  .gripped-feature-container:hover .gripped-feature-title {
+    background: linear-gradient(
+      135deg,
+      hsl(var(--primary)) 0%,
+      hsl(var(--secondary)) 50%,
+      hsl(var(--primary)) 100%
+    );
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientShift 3s ease infinite;
+  }
+}
+

@@ -1,0 +1,301 @@
+/**
+ * FeatureCard Usage Examples
+ * 
+ * Comprehensive examples demonstrating all features and use cases
+ */
+
+'use client'
+
+import React from 'react'
+import { FeatureCard } from './FeatureCard'
+import { Zap, Shield, Clock, Globe, Lock, BarChart, Rocket, Sparkles } from 'lucide-react'
+import { motion } from 'framer-motion'
+
+/**
+ * Example 1: Basic Usage
+ */
+export function BasicExample() {
+  return (
+    <FeatureCard
+      title="Lightning Fast Processing"
+      description="Process applications in minutes, not days. Experience unprecedented speed with our AI-powered automation."
+      icon={Zap}
+      buttonText="Learn More"
+    />
+  )
+}
+
+/**
+ * Example 2: With Link Navigation
+ */
+export function LinkExample() {
+  return (
+    <FeatureCard
+      title="Get Started"
+      description="Start your journey with our comprehensive platform."
+      icon={Rocket}
+      href="/dashboard"
+      buttonText="Go to Dashboard"
+      variant="highlighted"
+    />
+  )
+}
+
+/**
+ * Example 3: With Click Handler
+ */
+export function ClickHandlerExample() {
+  const handleClick = () => {
+    console.log('Feature card clicked!')
+    // Navigate or perform action
+  }
+
+  return (
+    <FeatureCard
+      title="Interactive Card"
+      description="Click to perform an action."
+      icon={Sparkles}
+      onClick={handleClick}
+      buttonText="Click Me"
+      variant="gradient"
+    />
+  )
+}
+
+/**
+ * Example 4: With Animation
+ */
+export function AnimationExample() {
+  return (
+    <FeatureCard
+      title="Animated Card"
+      description="Smooth animations with Framer Motion."
+      icon={Sparkles}
+      variant="gradient"
+      size="lg"
+      motionProps={{
+        initial: { opacity: 0, y: 20 },
+        animate: { opacity: 1, y: 0 },
+        transition: { duration: 0.5 },
+        whileHover: { scale: 1.05, y: -5 },
+        whileTap: { scale: 0.95 },
+      }}
+      buttonText="Hover Me"
+    />
+  )
+}
+
+/**
+ * Example 5: Loading State
+ */
+export function LoadingExample() {
+  return (
+    <FeatureCard
+      title="Loading Feature"
+      description="This card is in a loading state."
+      icon={Zap}
+      loading={true}
+      buttonText="Loading..."
+    />
+  )
+}
+
+/**
+ * Example 6: Disabled State
+ */
+export function DisabledExample() {
+  return (
+    <FeatureCard
+      title="Coming Soon"
+      description="This feature will be available in the next update."
+      icon={Sparkles}
+      disabled={true}
+      buttonText="Coming Soon"
+    />
+  )
+}
+
+/**
+ * Example 7: With Badge
+ */
+export function BadgeExample() {
+  return (
+    <FeatureCard
+      title="New Feature"
+      description="Check out our latest addition to the platform."
+      icon={Sparkles}
+      variant="highlighted"
+      showBadge={true}
+      badgeText="New"
+      buttonText="Explore"
+    />
+  )
+}
+
+/**
+ * Example 8: With Children Content
+ */
+export function ChildrenExample() {
+  return (
+    <FeatureCard
+      title="Feature with Details"
+      description="This card includes additional content below."
+      icon={Zap}
+      buttonText="Learn More"
+    >
+      <div className="mt-4 p-4 bg-background-surface rounded-lg">
+        <ul className="space-y-2 text-sm text-text-secondary">
+          <li>• Feature 1: Fast processing</li>
+          <li>• Feature 2: Secure storage</li>
+          <li>• Feature 3: Real-time updates</li>
+        </ul>
+      </div>
+    </FeatureCard>
+  )
+}
+
+/**
+ * Example 9: All Variants Grid
+ */
+export function AllVariantsExample() {
+  const features = [
+    {
+      title: 'Default',
+      description: 'Default variant style',
+      icon: Zap,
+      variant: 'default' as const,
+    },
+    {
+      title: 'Highlighted',
+      description: 'Highlighted variant style',
+      icon: Shield,
+      variant: 'highlighted' as const,
+      showBadge: true,
+      badgeText: 'New',
+    },
+    {
+      title: 'Minimal',
+      description: 'Minimal variant style',
+      icon: Clock,
+      variant: 'minimal' as const,
+    },
+    {
+      title: 'Gradient',
+      description: 'Gradient variant style',
+      icon: Globe,
+      variant: 'gradient' as const,
+    },
+  ]
+
+  return (
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      {features.map((feature) => (
+        <FeatureCard
+          key={feature.title}
+          {...feature}
+          buttonText="Learn More"
+        />
+      ))}
+    </div>
+  )
+}
+
+/**
+ * Example 10: All Sizes Comparison
+ */
+export function AllSizesExample() {
+  const sizes: Array<'sm' | 'md' | 'lg'> = ['sm', 'md', 'lg']
+
+  return (
+    <div className="flex flex-col gap-6">
+      {sizes.map((size) => (
+        <FeatureCard
+          key={size}
+          title={`${size.toUpperCase()} Size`}
+          description={`${size} size variant example`}
+          icon={Zap}
+          size={size}
+          buttonText={`${size} Button`}
+        />
+      ))}
+    </div>
+  )
+}
+
+/**
+ * Example 11: Responsive Grid Layout
+ */
+export function ResponsiveGridExample() {
+  const features = [
+    { title: 'Fast Processing', description: 'Lightning fast', icon: Zap },
+    { title: 'Secure', description: 'Bank-level security', icon: Shield },
+    { title: 'Real-Time', description: 'Instant updates', icon: Clock },
+    { title: 'Multi-Language', description: '3 languages', icon: Globe },
+    { title: 'Private', description: 'Complete privacy', icon: Lock },
+    { title: 'Analytics', description: 'Data insights', icon: BarChart },
+  ]
+
+  return (
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      {features.map((feature) => (
+        <FeatureCard
+          key={feature.title}
+          {...feature}
+          buttonText="Learn More"
+          motionProps={{
+            initial: { opacity: 0, y: 20 },
+            whileInView: { opacity: 1, y: 0 },
+            viewport: { once: true },
+            transition: { duration: 0.5 },
+          }}
+        />
+      ))}
+    </div>
+  )
+}
+
+/**
+ * Example 12: With Lazy Loading
+ */
+export function LazyLoadingExample() {
+  return (
+    <FeatureCard
+      title="Lazy Loaded Icon"
+      description="Icon loads lazily for better performance."
+      icon={Sparkles}
+      lazyLoad={true}
+      buttonText="See Performance"
+    />
+  )
+}
+
+/**
+ * Example 13: Custom Test ID
+ */
+export function CustomTestIdExample() {
+  return (
+    <FeatureCard
+      title="Testable Card"
+      description="This card has a custom test ID for testing."
+      icon={Zap}
+      data-testid="custom-feature-card"
+      buttonText="Test Me"
+    />
+  )
+}
+
+/**
+ * Example 14: Error Boundary Test
+ * (This would trigger an error in a real scenario)
+ */
+export function ErrorBoundaryExample() {
+  return (
+    <FeatureCard
+      title="Error Handling"
+      description="This card is wrapped in an error boundary."
+      icon={Zap}
+      buttonText="Safe Card"
+    />
+  )
+}
+

@@ -1,0 +1,263 @@
+{
+  "common": {
+    "getStarted": "Get Started",
+    "learnMore": "Learn More",
+    "contactUs": "Contact Us",
+    "readMore": "Read More",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "dashboard": "Dashboard"
+  },
+  "home": {
+    "title": "Streamline Your Japan Immigration Journey",
+    "subtitle": "Experience the future of visa processing with AI-powered automation, real-time tracking, and seamless document management. Transform your application journey today.",
+    "trustBadge": "Powered by Advanced AI & Automation",
+    "stats": {
+      "applications": "Applications Processed",
+      "successRate": "Success Rate",
+      "timeSaved": "Time Saved",
+      "support": "Support Available"
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive solutions for your Japan immigration needs, powered by cutting-edge technology",
+    "visaProcessing": {
+      "title": "Visa Processing Automation",
+      "description": "Automated visa application processing with intelligent document handling and real-time status updates.",
+      "features": {
+        "title": "Key Features",
+        "subtitle": "Innovative features that make visa processing simple and efficient.",
+        "automatedForm": {
+          "title": "Automated Form Filling",
+          "description": "AI-powered form completion with intelligent field detection and validation."
+        },
+        "realTime": {
+          "title": "Real-Time Processing",
+          "description": "Instant document processing with status updates and notifications."
+        },
+        "secure": {
+          "title": "Secure & Compliant",
+          "description": "Bank-level security with GDPR and CCPA compliance."
+        },
+        "timeSavings": {
+          "title": "50% Time Savings",
+          "description": "Reduce processing time significantly with automated workflows."
+        }
+      },
+      "process": {
+        "title": "How It Works",
+        "subtitle": "Complete your visa application in 4 simple steps",
+        "step1": {
+          "title": "Document Upload",
+          "description": "Upload your documents securely through our encrypted portal."
+        },
+        "step2": {
+          "title": "AI Processing",
+          "description": "Our AI analyzes and extracts data from your documents automatically."
+        },
+        "step3": {
+          "title": "Form Generation",
+          "description": "Application forms are automatically filled with extracted information."
+        },
+        "step4": {
+          "title": "Review & Submit",
+          "description": "Review the completed forms and submit with one click."
+        }
+      },
+      "cta": {
+        "title": "Ready to Get Started?",
+        "description": "Start automating your visa application process today and save valuable time.",
+        "button": "Start Free Trial"
+      }
+    },
+    "documentAutomation": {
+      "title": "Document Automation",
+      "description": "AI-powered document processing, template generation, and intelligent formatting for all your needs.",
+      "features": {
+        "title": "Key Features",
+        "subtitle": "Innovative features that make document processing simple and efficient.",
+        "processing": {
+          "title": "Document Processing",
+          "description": "AI-powered document analysis and data extraction from any format."
+        },
+        "template": {
+          "title": "Template Generation",
+          "description": "Automatically generate professional documents from templates."
+        },
+        "conversion": {
+          "title": "Format Conversion",
+          "description": "Convert between PDF, DOCX, and other formats seamlessly."
+        },
+        "batch": {
+          "title": "Batch Processing",
+          "description": "Process multiple documents simultaneously for maximum efficiency."
+        }
+      },
+      "benefits": {
+        "title": "Benefits",
+        "benefit1": "Reduce manual data entry by 90%",
+        "benefit2": "Eliminate human errors in document processing",
+        "benefit3": "Process documents 10x faster than manual methods",
+        "benefit4": "Maintain consistent formatting across all documents"
+      },
+      "cta": {
+        "title": "Ready to Automate?",
+        "description": "Start automating your document processing today and save time and resources.",
+        "button": "Start Free Trial"
+      }
+    },
+    "aiVerification": {
+      "title": "AI Verification",
+      "description": "Advanced AI-powered document verification with QR code integration and fraud detection.",
+      "features": {
+        "title": "Key Features",
+        "subtitle": "Advanced AI technology for document verification.",
+        "analysis": {
+          "title": "AI Document Analysis",
+          "description": "Advanced machine learning models for document classification and validation."
+        },
+        "qr": {
+          "title": "QR Code Verification",
+          "description": "Generate and verify secure QR codes for document authenticity."
+        },
+        "fraud": {
+          "title": "Fraud Detection",
+          "description": "Detect anomalies and potential fraud with 99.5% accuracy."
+        },
+        "realtime": {
+          "title": "Real-Time Validation",
+          "description": "Instant verification results with detailed confidence scores."
+        }
+      },
+      "stats": {
+        "accuracy": "Accuracy Rate",
+        "time": "Verification Time",
+        "verified": "Documents Verified"
+      },
+      "cta": {
+        "title": "Ready to Verify?",
+        "description": "Ensure document authenticity with our AI verification system.",
+        "button": "Start Free Trial"
+      }
+    }
+  },
+  "about": {
+    "title": "About Risenova",
+    "subtitle": "Founded with a mission to make Japan immigration simple, accessible, and efficient for everyone.",
+    "story": {
+      "title": "Our Story",
+      "content": "Risenova Japan HR was founded to revolutionize the immigration process to Japan. By harnessing the power of AI and automation technology, we simplify complex visa application processes, making it possible for everyone to start a new life in Japan."
+    },
+    "values": {
+      "title": "Our Values",
+      "innovation": {
+        "title": "Innovation",
+        "description": "Constantly pushing boundaries with cutting-edge technology."
+      },
+      "clientFirst": {
+        "title": "Client-First",
+        "description": "Your success is our top priority in everything we do."
+      },
+      "excellence": {
+        "title": "Excellence",
+        "description": "Delivering exceptional quality in every service we provide."
+      },
+      "global": {
+        "title": "Global Reach",
+        "description": "Serving clients worldwide with localized expertise."
+      }
+    },
+    "stats": {
+      "applications": "Applications Processed",
+      "successRate": "Success Rate",
+      "countries": "Countries Served"
+    },
+    "cta": {
+      "title": "Work With Us",
+      "description": "Ready to start your journey to Japan? Get in touch with us today.",
+      "button": "Contact Us"
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have questions or need assistance? We are here to help you.",
+    "form": {
+      "title": "Send us a Message",
+      "description": "Fill out the form below and we will get back to you.",
+      "name": "Your Name",
+      "email": "Email Address",
+      "phone": "Phone (Optional)",
+      "subject": "Subject",
+      "message": "Your Message",
+      "send": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully! We will get back to you soon.",
+      "error": "Failed to send message. Please try again."
+    },
+    "info": {
+      "title": "Contact Information",
+      "subtitle": "Don't hesitate to reach out. We typically respond within 24 hours.",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "businessHours": "Business Hours",
+      "hours": "Monday - Friday: 9:00 AM - 6:00 PM (JST)"
+    }
+  },
+  "dashboard": {
+    "overview": "Overview",
+    "visaProcessing": "Visa Processing",
+    "documents": "Documents",
+    "verification": "Verification",
+    "automation": "Automation",
+    "analytics": "Analytics",
+    "activity": "Activity",
+    "data": "Data Management",
+    "integrations": "Integrations",
+    "settings": "Settings",
+    "help": "Help & Support",
+    "logout": "Logout"
+  },
+  "features": {
+    "lightning": {
+      "title": "Lightning Fast",
+      "description": "Process applications in minutes, not days."
+    },
+    "security": {
+      "title": "Bank-Level Security",
+      "description": "Your data is protected with enterprise-grade encryption."
+    },
+    "tracking": {
+      "title": "Real-Time Tracking",
+      "description": "Monitor your application status in real-time."
+    },
+    "language": {
+      "title": "Multi-Language",
+      "description": "Support for English, Japanese, and Bengali."
+    },
+    "privacy": {
+      "title": "Privacy First",
+      "description": "Complete control over your personal information."
+    },
+    "analytics": {
+      "title": "Advanced Analytics",
+      "description": "Data-driven insights for better decisions."
+    }
+  }
+}

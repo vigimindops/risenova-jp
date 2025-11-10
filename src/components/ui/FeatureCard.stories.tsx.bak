@@ -1,0 +1,361 @@
+/**
+ * FeatureCard Storybook Stories
+ * 
+ * Comprehensive Storybook stories for all component variants
+ * 
+ * @fileoverview Storybook configuration for FeatureCard component
+ */
+
+import type { Meta, StoryObj } from '@storybook/react'
+import { FeatureCard } from './FeatureCard'
+import { Zap, Shield, Clock, Globe, Lock, BarChart, Sparkles, Rocket } from 'lucide-react'
+import { motion } from 'framer-motion'
+
+const meta: Meta<typeof FeatureCard> = {
+  title: 'Components/FeatureCard',
+  component: FeatureCard,
+  parameters: {
+    layout: 'centered',
+    docs: {
+      description: {
+        component:
+          'A comprehensive, production-ready feature card component with responsive design, accessibility, error handling, and performance optimizations.',
+      },
+    },
+  },
+  tags: ['autodocs'],
+  argTypes: {
+    variant: {
+      control: 'select',
+      options: ['default', 'highlighted', 'minimal', 'gradient'],
+      description: 'Visual variant style',
+    },
+    size: {
+      control: 'select',
+      options: ['sm', 'md', 'lg'],
+      description: 'Size variant',
+    },
+    loading: {
+      control: 'boolean',
+      description: 'Loading state',
+    },
+    disabled: {
+      control: 'boolean',
+      description: 'Disabled state',
+    },
+    showBadge: {
+      control: 'boolean',
+      description: 'Show badge indicator',
+    },
+    lazyLoad: {
+      control: 'boolean',
+      description: 'Enable lazy loading for icon',
+    },
+  },
+}
+
+export default meta
+type Story = StoryObj<typeof FeatureCard>
+
+/**
+ * Default Variant
+ */
+export const Default: Story = {
+  args: {
+    title: 'Lightning Fast Processing',
+    description: 'Process applications in minutes, not days. Experience unprecedented speed with our AI-powered automation.',
+    icon: Zap,
+    variant: 'default',
+    size: 'md',
+    buttonText: 'Learn More',
+  },
+}
+
+/**
+ * Highlighted Variant
+ */
+export const Highlighted: Story = {
+  args: {
+    title: 'Bank-Level Security',
+    description: 'Your data is protected with enterprise-grade encryption and security measures.',
+    icon: Shield,
+    variant: 'highlighted',
+    size: 'md',
+    buttonText: 'Explore Security',
+    showBadge: true,
+    badgeText: 'Secure',
+  },
+}
+
+/**
+ * Minimal Variant
+ */
+export const Minimal: Story = {
+  args: {
+    title: 'Real-Time Tracking',
+    description: 'Monitor your application status in real-time with instant updates.',
+    icon: Clock,
+    variant: 'minimal',
+    size: 'md',
+    buttonText: 'View Dashboard',
+  },
+}
+
+/**
+ * Gradient Variant
+ */
+export const Gradient: Story = {
+  args: {
+    title: 'Multi-Language Support',
+    description: 'Support for English, Japanese, and Bengali languages.',
+    icon: Globe,
+    variant: 'gradient',
+    size: 'md',
+    buttonText: 'Change Language',
+  },
+}
+
+/**
+ * Small Size
+ */
+export const Small: Story = {
+  args: {
+    title: 'Privacy First',
+    description: 'Complete control over your personal information.',
+    icon: Lock,
+    variant: 'default',
+    size: 'sm',
+    buttonText: 'Privacy Policy',
+  },
+}
+
+/**
+ * Large Size
+ */
+export const Large: Story = {
+  args: {
+    title: 'Advanced Analytics',
+    description: 'Data-driven insights for better decisions. Track your application progress and understand timelines.',
+    icon: BarChart,
+    variant: 'default',
+    size: 'lg',
+    buttonText: 'View Analytics',
+  },
+}
+
+/**
+ * With Link
+ */
+export const WithLink: Story = {
+  args: {
+    title: 'Get Started',
+    description: 'Start your journey with our comprehensive platform.',
+    icon: Rocket,
+    variant: 'highlighted',
+    size: 'md',
+    href: '/dashboard',
+    buttonText: 'Go to Dashboard',
+  },
+}
+
+/**
+ * Loading State
+ */
+export const Loading: Story = {
+  args: {
+    title: 'Loading Feature',
+    description: 'This card is in a loading state.',
+    icon: Sparkles,
+    variant: 'default',
+    size: 'md',
+    loading: true,
+    buttonText: 'Loading...',
+  },
+}
+
+/**
+ * Disabled State
+ */
+export const Disabled: Story = {
+  args: {
+    title: 'Coming Soon',
+    description: 'This feature will be available in the next update.',
+    icon: Sparkles,
+    variant: 'default',
+    size: 'md',
+    disabled: true,
+    buttonText: 'Coming Soon',
+  },
+}
+
+/**
+ * With Badge
+ */
+export const WithBadge: Story = {
+  args: {
+    title: 'New Feature',
+    description: 'Check out our latest addition to the platform.',
+    icon: Sparkles,
+    variant: 'highlighted',
+    size: 'md',
+    showBadge: true,
+    badgeText: 'New',
+    buttonText: 'Explore',
+  },
+}
+
+/**
+ * With Children Content
+ */
+export const WithChildren: Story = {
+  args: {
+    title: 'Feature with Details',
+    description: 'This card includes additional content below.',
+    icon: Zap,
+    variant: 'default',
+    size: 'md',
+    buttonText: 'Learn More',
+    children: (
+      <div className="mt-4 p-4 bg-background-surface rounded-lg">
+        <ul className="space-y-2 text-sm text-text-secondary">
+          <li>• Feature 1: Fast processing</li>
+          <li>• Feature 2: Secure storage</li>
+          <li>• Feature 3: Real-time updates</li>
+        </ul>
+      </div>
+    ),
+  },
+}
+
+/**
+ * With Animation
+ */
+export const WithAnimation: Story = {
+  args: {
+    title: 'Animated Card',
+    description: 'This card includes Framer Motion animations.',
+    icon: Sparkles,
+    variant: 'gradient',
+    size: 'md',
+    buttonText: 'Animate',
+    motionProps: {
+      initial: { opacity: 0, y: 20 },
+      animate: { opacity: 1, y: 0 },
+      transition: { duration: 0.5 },
+      whileHover: { scale: 1.05 },
+      whileTap: { scale: 0.95 },
+    },
+  },
+}
+
+/**
+ * All Variants Grid
+ */
+export const AllVariants: Story = {
+  render: () => (
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 p-8 max-w-7xl mx-auto">
+      <FeatureCard
+        title="Default"
+        description="Default variant style"
+        icon={Zap}
+        variant="default"
+        buttonText="Learn More"
+      />
+      <FeatureCard
+        title="Highlighted"
+        description="Highlighted variant style"
+        icon={Shield}
+        variant="highlighted"
+        buttonText="Explore"
+        showBadge
+        badgeText="New"
+      />
+      <FeatureCard
+        title="Minimal"
+        description="Minimal variant style"
+        icon={Clock}
+        variant="minimal"
+        buttonText="View"
+      />
+      <FeatureCard
+        title="Gradient"
+        description="Gradient variant style"
+        icon={Globe}
+        variant="gradient"
+        buttonText="Discover"
+      />
+    </div>
+  ),
+  parameters: {
+    layout: 'fullscreen',
+  },
+}
+
+/**
+ * All Sizes Comparison
+ */
+export const AllSizes: Story = {
+  render: () => (
+    <div className="flex flex-col gap-6 p-8 max-w-4xl mx-auto">
+      <FeatureCard
+        title="Small Size"
+        description="Small size variant"
+        icon={Zap}
+        size="sm"
+        buttonText="Small"
+      />
+      <FeatureCard
+        title="Medium Size"
+        description="Medium size variant (default)"
+        icon={Zap}
+        size="md"
+        buttonText="Medium"
+      />
+      <FeatureCard
+        title="Large Size"
+        description="Large size variant"
+        icon={Zap}
+        size="lg"
+        buttonText="Large"
+      />
+    </div>
+  ),
+  parameters: {
+    layout: 'fullscreen',
+  },
+}
+
+/**
+ * Interactive States
+ */
+export const InteractiveStates: Story = {
+  render: () => (
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-6 p-8 max-w-6xl mx-auto">
+      <FeatureCard
+        title="Normal State"
+        description="Default interactive state"
+        icon={Zap}
+        buttonText="Click Me"
+        onClick={() => alert('Clicked!')}
+      />
+      <FeatureCard
+        title="Loading State"
+        description="Card in loading state"
+        icon={Shield}
+        loading
+        buttonText="Loading..."
+      />
+      <FeatureCard
+        title="Disabled State"
+        description="Card in disabled state"
+        icon={Clock}
+        disabled
+        buttonText="Disabled"
+      />
+    </div>
+  ),
+  parameters: {
+    layout: 'fullscreen',
+  },
+}
+
